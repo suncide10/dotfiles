@@ -1,6 +1,6 @@
-set -x FZF_DEFAULT_OPTS '
-	--color=fg:#878580,bg:#100F0F,hl:#CECDC3
-	--color=fg+:#878580,bg+:#1C1B1A,hl+:#CECDC3
-	--color=border:#AF3029,header:#CECDC3,gutter:#100F0F
-	--color=spinner:#24837B,info:#24837B,separator:#282726
-	--color=pointer:#AD8301,marker:#AF3029,prompt:#AD8301'
+set -x FZF_DEFAULT_OPTS "\
+--color=bg+:#363A4F,bg:#24273A,spinner:#F4DBD6,hl:#ED8796 \
+--color=fg:#CAD3F5,header:#ED8796,info:#C6A0F6,pointer:#F4DBD6 \
+--color=marker:#B7BDF8,fg+:#CAD3F5,prompt:#C6A0F6,hl+:#ED8796 \
+--color=selected-bg:#494D64 \
+--color=border:#6E738D,label:#CAD3F5"

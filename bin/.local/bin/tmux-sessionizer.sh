@@ -3,7 +3,7 @@
 if [[ $# -eq 1 ]]; then
     selected=$1
 else
-    selected=$(find ~/Code -mindepth 1 -maxdepth 2 -type d | fzf --tmux=center,80%)
+    selected=$(find ~/dev/code -mindepth 1 -maxdepth 2 -type d | fzf --tmux=center,80%)
 fi
 
 if [[ -z $selected ]]; then
